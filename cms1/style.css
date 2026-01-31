@@ -1,0 +1,78 @@
+/* ---------- Basic Reset ---------- */
+body {
+  background: #f4f6f8;
+  color: #333;
+}
+/* ---------- Hero / Main Content ---------- */
+section {
+  width: 90%;
+  margin: 40px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.animated-border {
+  display: block;
+  padding: 0 0 15px 0;
+  color: #000b73;
+  font-size: 28px;
+  font-weight: bold;
+  text-align: center;
+  margin: 0 auto;
+  position: relative;
+  border: 3px solid transparent;
+  border-radius: 10px;
+  background: linear-gradient(white, white) padding-box,
+              linear-gradient(90deg, #ff0000, #00ff00, #0000ff, #ff00ff, #ff0000) border-box;
+  background-size: 200% 200%;
+  animation: borderMove 4s linear infinite;
+}
+
+/* Animation for gradient movement */
+@keyframes borderMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+/* ---------- Forms ---------- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input, textarea, select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  background: #004aad;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #003580;
+}
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+  }
+}

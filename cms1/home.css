@@ -1,0 +1,147 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+/* ================= HEADER FIX ================= */
+/* header.php ko full width force */
+header,
+.header,
+.top-header,
+.header-container,
+.navbar {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* ================= SLIDER ================= */
+.slider {
+  width: 100%;
+  max-width: 100%;
+  position: relative;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+/* Slides wrapper */
+.slides {
+  display: flex;
+  width: 100%;
+  transition: transform 0.6s ease-in-out;
+}
+
+/* Single slide */
+.slide {
+  min-width: 100%;
+}
+
+/* Slider images */
+.slide img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Slider buttons */
+.btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  border: none;
+  padding: 12px 18px;
+  font-size: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.btn:hover {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+#prev {
+  left: 15px;
+}
+
+#next {
+  right: 15px;
+}
+
+/* ================= MAIN SECTION ================= */
+section {
+  width: 90%;
+  max-width: 1100px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+section h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #003580;
+}
+
+section p {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 25px;
+}
+
+/* ================= BUTTONS ================= */
+button {
+  background: #004aad;
+  color: #ffffff;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #003580;
+}
+
+/* ================= FORMS (future pages) ================= */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input,
+textarea,
+select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .slide img {
+    height: 280px;
+  }
+
+  section {
+    padding: 25px;
+  }
+}

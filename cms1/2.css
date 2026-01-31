@@ -1,0 +1,71 @@
+/* Dashboard Layout */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #136ce1e6;
+    color: white;
+    position: fixed;
+    padding-top: 20px;
+}
+
+.sidebar h2 {
+    text-align: center;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    color: white;
+    margin-top: 10px;
+}
+
+.sidebar a:hover {
+    background: #020332;
+}
+
+.content {
+    margin-left: 250px;
+    padding: 20px;
+    color: #04055d;
+}
+
+/* ------ FIXED HEADING SIZES ------ */
+a1 {
+    font-size: 80px !important;  
+    font-weight: 700;
+}
+
+a2 {
+    font-size: 70px !important;  
+    font-weight: 600;
+}
+
+a3 {
+    font-size:60px !important;   
+    font-weight: 500;
+}
+
+
+/* Sticker Bunny */
+body {
+    background: linear-gradient(135deg, #ffe6f7, #e0f7ff);
+    height: 100vh;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.sticker {
+    width: 250px;
+    height: 250px;
+    background-image: url('hi.WebP');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}

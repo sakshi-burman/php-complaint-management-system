@@ -1,0 +1,191 @@
+body {
+    font-family: Poppins, sans-serif;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+/* ----- SIDEBAR ----- */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #136ce1e6;
+    color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding-top: 20px;
+}
+.sidebar h2 {
+    text-align: center;
+}
+.sidebar a {
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    color: white;
+    margin-top: 10px;
+}
+
+.sidebar a:hover {
+    background: #020332;
+}
+
+/* ----- MAIN CONTENT ----- */
+.content {
+    margin-left: 250px; /* Sidebar space */
+    padding: 20px;
+    min-height: 100vh;
+    color: #04055d;
+    box-shadow: 0 0 8px #58a6ff;
+}
+
+/* ----- FORM CONTAINER ----- */
+.container {
+    width: 500px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(34, 86, 197, 0.08);
+    animation: fadeIn 0.6s ease-in-out;
+    margin: 20px auto;   /* Center inside content area */
+}
+
+/* ----- ANIMATION ----- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color:  #04055d;
+}
+
+/* ----- INPUT FIELDS ----- */
+.input-box {
+    position: relative;
+}
+
+input[type="text"] {
+    width: 90%;
+    padding: 12px 40px;
+    margin: 8px 0 15px;
+    border: none;
+    background: #f7f9fcff;
+    color: #3b82f6;
+    border-radius: 8px;
+    outline: none;
+    transition: .3s;
+    font-size: 15px;
+}
+
+input[type="text"]:focus {
+    box-shadow: 0 0 8px #58a6ff;
+}
+
+.input-box i {
+    position: absolute;
+    left: 12px;
+    top: 14px;
+    color: #8b949e;
+}
+
+/* ----- BUTTONS ----- */
+.btn-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+button {
+    flex: 1;
+    padding: 12px;
+    background: #238636;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* Delete */
+.btn-red { background: #d62828; }
+.btn-red:hover { background: #b31f1f; }
+
+/* Update */
+.btn-blue { background: #2563eb; }
+.btn-blue:hover { background: #1d4ed8; }
+
+/* Show */
+.btn-yellow { background: #f4a261; }
+.btn-yellow:hover { background: #e2812f; }
+
+/* ----- SUCCESS POPUP ----- */
+.success-popup {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #2a9d8f;
+    padding: 15px 20px;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    display: none;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    animation: popIn 0.5s ease-in-out;
+}
+
+@keyframes popIn {
+    from { opacity: 0; transform: scale(0.7); }
+    to   { opacity: 1; transform: scale(1); }
+}
+
+.success-popup i {
+    margin-right: 10px;
+    color: #d1fae5;
+}
+
+.input-box select {
+    width: 100%;
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+    background: #f1f5f9;
+    padding-left: 40px;
+    font-size: 15px;
+    outline: none;
+    appearance: none; /* removes default arrow */
+    cursor: pointer;
+}
+
+/* custom arrow on right side */
+.input-box {
+    position: relative;
+}
+
+.input-box::after {
+    content: "\f078"; /* FontAwesome down arrow */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #555;
+    pointer-events: none;
+}
+.input-box i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #0c152b;
+}
+
